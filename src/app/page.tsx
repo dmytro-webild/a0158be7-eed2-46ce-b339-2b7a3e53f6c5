@@ -560,7 +560,7 @@ export default function LandingPage() {
 
   <div id="footer" data-section="footer">
       <FooterMedia
-      videoSrc="http://img.b2bpic.net/free-photo/top-view-cucumber-slices-topped-with-creamy-side-dish_140725-8868.jpg"
+      videoSrc="http://img.b2bpic.net/free-photo/top-view-cucumber-slices-topped-with-creamy-side-dish_140725-8868.jpg?_wi=1"
       videoAriaLabel="Assortment of chips, biscuits, stickers, and laptops rotating"
       logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=fvzbtn"
       logoAlt="Delightful Bites & Bytes logo"
@@ -631,7 +631,7 @@ export default function LandingPage() {
         },
       ]}
       copyrightText="© 2024 Delightful Bites & Bytes. All rights reserved."
-      imageSrc="http://img.b2bpic.net/free-photo/top-view-cucumber-slices-topped-with-creamy-side-dish_140725-8868.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/top-view-cucumber-slices-topped-with-creamy-side-dish_140725-8868.jpg?_wi=2"
       imageAlt="cinematic slow motion chips and biscuits falling"
     />
   </div>
